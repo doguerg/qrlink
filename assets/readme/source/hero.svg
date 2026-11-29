@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="ht hd">
+  <title id="ht">qrlink Doğu kartı: araç camındaki QR sayfası</title>
+  <desc id="hd">Doğu aracının camındaki QR kodun açtığı statik sayfa: arama ve WhatsApp düğmeleri.</desc>
+  <defs></defs>
+  <rect width="1200" height="360" fill="#0A0C0F"/>
+<text x="64" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#EEF3F8" letter-spacing="2.2">STATİK SAYFA · QR ARKASI</text><text x="64" y="158" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="54" fill="#EEF3F8" font-weight="700" letter-spacing="-1.2">qrlink · Doğu</text><text x="64" y="206" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="23" fill="#A9B6C4">Araç camındaki QR'ın açtığı sayfa:</text><text x="64" y="238" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="23" fill="#A9B6C4">şikâyet değil, tek dokunuşla ulaşma.</text><text x="64" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#7C8A99">tek index.html · 19 KB · sunucu yok</text><rect x="64" y="300" width="88" height="3" rx="1.5" fill="#EEF3F8"/>
+<rect x="730" y="34" width="400" height="300" rx="22" fill="#0F141A" stroke="#233040" stroke-width="1"/>
+<rect x="862" y="44" width="136" height="18" rx="9" fill="#1B242E"/>
+<rect x="800" y="86" width="260" height="78" rx="8" fill="#F4F6F8" stroke="#C9D2DA" stroke-width="1"/>
+<rect x="800" y="86" width="16" height="78" rx="8" fill="#1B4FA0"/>
+<rect x="808" y="86" width="8" height="78" rx="0" fill="#1B4FA0"/>
+<text x="938" y="137" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" fill="#10151A" font-weight="700" text-anchor="middle">06 DDV 196</text>
+<text x="930" y="190" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19" fill="#A9B6C4" text-anchor="middle">Sürücüye ulaşın</text>
+<rect x="770" y="214" width="320" height="44" rx="10" fill="#16202B" stroke="#2C3A49" stroke-width="1"/>
+<text x="930" y="242" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" fill="#D7E0EA" text-anchor="middle">Ara</text>
+<rect x="770" y="266" width="320" height="44" rx="10" fill="#123B22" stroke="#1E5C35" stroke-width="1"/>
+<text x="930" y="294" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" fill="#9BE0B0" text-anchor="middle">WhatsApp</text>
+<text x="1130" y="364" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="0" fill="#000"></text>
+</svg>

@@ -1,1 +1,38 @@
-PHAgYWxpZ249ImNlbnRlciI+CiAgPGEgaHJlZj0iLi9SRUFETUUudHIubWQiPlTDvHJrw6dlPC9hPiDCtyA8Yj5FbmdsaXNoPC9iPgo8L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj4KICA8aW1nIHNyYz0iLi9hc3NldHMvcmVhZG1lL2hlcm8tZW4uc3ZnIiB3aWR0aD0iMTAwJSIgYWx0PSJUaGUgb25lLXBhZ2UgY29udGFjdCBjYXJkIGJlaGluZCB0aGUgUVIgY29kZSBvbiBhIGNhciB3aW5kb3ciPgo8L3A+CgojIHFybGluawoKVGhlIHNpbmdsZSBwYWdlIGJlaGluZCB0aGUgUVIgY29kZSBvbiB0aGUgY2FyIHdpbmRvdy4gVGhlIHBvaW50IGlzIG5vdCB0byBjb21wbGFpbiwgaXQgaXMgdG8gYmUKcmVhY2hhYmxlOiB5b3UgYmxvY2tlZCBzb21lb25lIGluLCB5b3VyIGxpZ2h0cyBhcmUgc3RpbGwgb24sIHNvbWVvbmUgdG91Y2hlZCB0aGUgY2FyLiBUaGUgb3RoZXIKc2lkZSBjYWxscyB3aXRoIG9uZSB0YXAuCgojIyBXaGF0IGlzIG9uIGl0Cgp8IEVsZW1lbnQgfCBCZWhhdmlvdXIgfAp8IDotLS0gfCA6LS0tIHwKfCBQaG9uZSBidXR0b24gfCBgdGVsOmAgbGluaywgZGlhbHMgZGlyZWN0bHkgb24gbW9iaWxlIHwKfCBXaGF0c0FwcCBidXR0b24gfCBgd2EubWVgIGxpbmssIHRoZSBwbGF0ZSB0ZXh0IGNvbWVzIHByZS1maWxsZWQgfAp8IE9wZW4gcGluZyB8IGBkYXNoLmRvZ3UuZ2VuLnRyL2FwaS9xci1zY2FuP2NhcmQ9ZG9ndWAsIGEgc2lsZW50IFRlbGVncmFtIG5vdGlmaWNhdGlvbiB8CgpXaGVuIHRoZSBwYWdlIG9wZW5zLCBvbmUgbGluZSBsYW5kcyBvbiB0aGUgZGFzaGJvYXJkOiB3aGljaCBjYXJkLCBhdCB3aGF0IHRpbWUuIFRoZSB2aXNpdG9yIGlzIG5ldmVyIGFza2VkIGFueXRoaW5nLgoKIyMgU3RydWN0dXJlCgpBIHNpbmdsZSBmaWxlOiBgaW5kZXguaHRtbGAuIE5vIHNlcnZlciwgbm8gYnVpbGQsIG5vIGRlcGVuZGVuY2llcy4gUHVibGlzaGVkIHRocm91Z2ggR2l0SHViIFBhZ2VzIG9yCkNsb3VkZmxhcmUgUGFnZXMuIEZvbnRzIGNvbWUgZnJvbSBHb29nbGUgRm9udHMgKEJhcmxvdyBTZW1pIENvbmRlbnNlZCwgZm9yIHRoZSBwbGF0ZSB0eXBvZ3JhcGh5KS4KCiMjIEN1c3RvbWlzaW5nCgpUaHJlZSBwbGFjZXMgY2hhbmdlIGluc2lkZSBgaW5kZXguaHRtbGA6IHRoZSBgdGVsOmAgbnVtYmVyLCB0aGUgYHdhLm1lYCBudW1iZXIgYW5kIHRoZSBgY2FyZD1gCnBhcmFtZXRlci4gVGhlIHBob25lIGFuZCBXaGF0c0FwcCBudW1iZXJzIGRvIG5vdCBoYXZlIHRvIGJlIHRoZSBzYW1lLgoKIyMgTm90ZXMKCi0gVGhlIGNhcmQgb3duZXIgYW5kIHRoZSBgY2FyZGAgcGFyYW1ldGVyIG11c3QgbWF0Y2g7IHRoZSBkYXNoYm9hcmQgY291bnRzIHRoZW0gc2VwYXJhdGVseSAoYGRvZ3VgLCBgcGVyaWApLgotIFRoZSBwaW5nIGlzIHN3YWxsb3dlZCBieSBgY2F0Y2hgOiB0aGUgcGFnZSBzdGlsbCB3b3JrcyB3aGVuIHRoZSBkYXNoYm9hcmQgaXMgZG93bi4K
+<p align="center">
+  <a href="./README.tr.md">Türkçe</a> · <b>English</b>
+</p>
+
+<p align="center">
+  <img src="./assets/readme/hero-en.svg" width="100%" alt="The one-page contact card behind the QR code on a car window">
+</p>
+
+# qrlink
+
+The single page behind the QR code on the car window. The point is not to complain, it is to be
+reachable: you blocked someone in, your lights are still on, someone touched the car. The other
+side calls with one tap.
+
+## What is on it
+
+| Element | Behaviour |
+| :--- | :--- |
+| Phone button | `tel:` link, dials directly on mobile |
+| WhatsApp button | `wa.me` link, the plate text comes pre-filled |
+| Open ping | `dash.dogu.gen.tr/api/qr-scan?card=dogu`, a silent Telegram notification |
+
+When the page opens, one line lands on the dashboard: which card, at what time. The visitor is never asked anything.
+
+## Structure
+
+A single file: `index.html`. No server, no build, no dependencies. Published through GitHub Pages or
+Cloudflare Pages. Fonts come from Google Fonts (Barlow Semi Condensed, for the plate typography).
+
+## Customising
+
+Three places change inside `index.html`: the `tel:` number, the `wa.me` number and the `card=`
+parameter. The phone and WhatsApp numbers do not have to be the same.
+
+## Notes
+
+- The card owner and the `card` parameter must match; the dashboard counts them separately (`dogu`, `peri`).
+- The ping is swallowed by `catch`: the page still works when the dashboard is down.

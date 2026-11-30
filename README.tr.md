@@ -1,1 +1,34 @@
-PHAgYWxpZ249ImNlbnRlciI+CiAgPGEgaHJlZj0iLi9SRUFETUUubWQiPkVuZ2xpc2g8L2E+IMK3IDxiPlTDvHJrw6dlPC9iPgo8L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj4KICA8aW1nIHNyYz0iLi9hc3NldHMvcmVhZG1lL2hlcm8tdHIuc3ZnIiB3aWR0aD0iMTAwJSIgYWx0PSJBcmHDpyBjYW3EsW5kYWtpIFFSIGtvZHVuIGHDp3TEscSfxLEgc3RhdGlrIGlsZXRpxZ9pbSBzYXlmYXPEsSI+CjwvcD4KCiMgcXJsaW5rCgpBcmFjxLFuIGNhbcSxbmRha2kgUVIga29kdW4gYcOndMSxxJ/EsSB0ZWsgc2F5ZmEuIEFtYcOnIMWfaWvDonlldCBkZcSfaWwsIHVsYcWfbWE6IHBhcmsgZXR0acSfaW4geWVyaSBrYXBhdG3EscWfLCBmYXJsYXLEsW4gYcOnxLFrIGthbG3EscWfIHlhIGRhIGFyYWPEsW5hIGRva3VudWxtdcWfIOKAlCBrYXLFn8SxIHRhcmFmIHRlayBkb2t1bnXFn2xhIGFyYXIuCgojIyBOZSB2YXIKCnwgw5bEn2UgfCBEYXZyYW7EscWfIHwKfCA6LS0tIHwgOi0tLSB8CnwgVGVsZWZvbiBkw7zEn21lc2kgfCBgdGVsOmAgYmHEn2xhbnTEsXPEsSwgbW9iaWxkZSBkb8SfcnVkYW4gYXJhbWEgfAp8IFdoYXRzQXBwIGTDvMSfbWVzaSB8IGB3YS5tZWAgYmHEn2xhbnTEsXPEsSwgcGxha2EgbWV0bmkgaGF6xLFyIGdlbGlyIHwKfCBBw6fEsWzEscWfIHBpbmdpIHwgYGRhc2guZG9ndS5nZW4udHIvYXBpL3FyLXNjYW4/Y2FyZD1kb2d1YCDigJQgc2Vzc2l6IFRlbGVncmFtIGJpbGRpcmltaSB8CgpTYXlmYSBhw6fEsWxkxLHEn8SxbmRhIHBhbmVsZSB0ZWsgc2F0xLFyIGTDvMWfZXI6IGhhbmdpIGthcnQsIG5lIHphbWFuLiBaaXlhcmV0w6dpeWUgaGnDp2JpciDFn2V5IHNvcnVsbWF6LgoKIyMgWWFwxLEKClRlayBkb3N5YTogYGluZGV4Lmh0bWxgLiBTdW51Y3UgeW9rLCBkZXJsZW1lIHlvaywgYmHEn8SxbWzEsWzEsWsgeW9rLiBHaXRIdWIgUGFnZXMgeWEgZGEgQ2xvdWRmbGFyZSBQYWdlcyDDvHplcmluZGVuIHlhecSxbmxhbsSxci4gRm9udGxhciBHb29nbGUgRm9udHMndGFuIGdlbGlyIChCYXJsb3cgU2VtaSBDb25kZW5zZWQsIHBsYWthIHRpcG9ncmFmaXNpIGnDp2luKS4KCiMjIEtpxZ9pc2VsbGXFn3Rpcm1lCgpgaW5kZXguaHRtbGAgacOnaW5kZSDDvMOnIHllciBkZcSfacWfaXI6IGB0ZWw6YCBudW1hcmFzxLEsIGB3YS5tZWAgbnVtYXJhc8SxIHZlIGBjYXJkPWAgcGFyYW1ldHJlc2kuIFRlbGVmb24gdmUgV2hhdHNBcHAgbnVtYXJhbGFyxLEgYXluxLEgb2xtYWsgem9ydW5kYSBkZcSfaWwuCgojIyBOb3RsYXIKCi0gS2FydCBzYWhpYmkgaWxlIGBjYXJkYCBwYXJhbWV0cmVzaSBlxZ9sZcWfbWVsaSwgcGFuZWxkZSBheXLEsSBzYXnEsWzEsXlvciAoYGRvZ3VgLCBgcGVyaWApLgotIFBpbmcgYGNhdGNoYCBpbGUgeXV0dWx1cjogcGFuZWwga2FwYWzEsXlrZW4gZGUgc2F5ZmEgw6dhbMSxxZ/EsXIuCg==
+<p align="center">
+  <a href="./README.md">English</a> · <b>Türkçe</b>
+</p>
+
+<p align="center">
+  <img src="./assets/readme/hero-tr.svg" width="100%" alt="Araç camındaki QR kodun açtığı statik iletişim sayfası">
+</p>
+
+# qrlink
+
+Aracın camındaki QR kodun açtığı tek sayfa. Amaç şikâyet değil, ulaşma: park ettiğin yeri kapatmış, farların açık kalmış ya da aracına dokunulmuş — karşı taraf tek dokunuşla arar.
+
+## Ne var
+
+| Öğe | Davranış |
+| :--- | :--- |
+| Telefon düğmesi | `tel:` bağlantısı, mobilde doğrudan arama |
+| WhatsApp düğmesi | `wa.me` bağlantısı, plaka metni hazır gelir |
+| Açılış pingi | `dash.dogu.gen.tr/api/qr-scan?card=dogu` — sessiz Telegram bildirimi |
+
+Sayfa açıldığında panele tek satır düşer: hangi kart, ne zaman. Ziyaretçiye hiçbir şey sorulmaz.
+
+## Yapı
+
+Tek dosya: `index.html`. Sunucu yok, derleme yok, bağımlılık yok. GitHub Pages ya da Cloudflare Pages üzerinden yayınlanır. Fontlar Google Fonts'tan gelir (Barlow Semi Condensed, plaka tipografisi için).
+
+## Kişiselleştirme
+
+`index.html` içinde üç yer değişir: `tel:` numarası, `wa.me` numarası ve `card=` parametresi. Telefon ve WhatsApp numaraları aynı olmak zorunda değil.
+
+## Notlar
+
+- Kart sahibi ile `card` parametresi eşleşmeli, panelde ayrı sayılıyor (`dogu`, `peri`).
+- Ping `catch` ile yutulur: panel kapalıyken de sayfa çalışır.

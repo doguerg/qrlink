@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/readme/hero-tr.png" width="100%" alt="Araç camındaki QR kodun açtığı statik iletişim sayfası">
+  <img src="./assets/readme/hero-tr.svg" width="100%" alt="Araç camındaki QR kodun açtığı statik iletişim sayfası">
 </p>
 
 # qrlink
